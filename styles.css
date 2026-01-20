@@ -1,0 +1,188 @@
+@font-face {
+  font-family: 'Norse';
+  src: url('fonts/Norse-Bold.otf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", Roboto, Ubuntu, Cantarell,
+               "Helvetica Neue", Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    background-color: #F9FAFB;
+}
+
+/* LEFT COL */
+
+.left-col {
+    background-image: url("assets/background-image.avif");
+    background-size: cover;
+    background-position: center;
+
+    min-width: 300px;
+    max-width: 600px;
+    min-height: 100vh;
+
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.left-col .banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    width: 100%;
+    padding: 20px 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    margin-top: 100px;
+}
+
+.banner img{
+    width: 100px;
+}
+
+.banner p {
+    font-family: 'Norse', serif;
+    font-size: 4em;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.left-col .credits {
+    color: white;
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+.credits a {
+    text-decoration: none;
+}
+
+/* RIGHT COL */
+
+.right-col {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    align-items: flex-start;
+    border: 1px solid black;
+    flex: 1;
+}
+
+.right-col .cta {
+    width: 100%;
+    padding: 50px 40px;
+    color: #111827;
+}
+
+.cta .cta-content {
+    max-width: 800px;
+}
+
+.cta-content > h2:nth-child(2) {
+    margin-bottom: 25px;
+}
+
+
+/* form */
+
+.form-container {
+    background-color: #FFFFFF;
+    width: 100%;
+    padding: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 300px;
+}
+
+form .form-row {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 60px;
+}
+
+form .form-col {
+    display: flex;
+    flex-direction: column;
+    row-gap: 2px;
+}
+
+form label {
+    color: #6B7280;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+}
+
+form input {
+    width: 250px;
+    padding: 8px 10px;
+    background-color: #FDFAF6;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+form input:valid {
+    border-color: blue;
+}
+
+form input:invalid {
+    border-color: #DC2626;
+}
+
+form input:focus {
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 1px #3B82F6;
+  outline: none;
+}
+
+/* third section */
+
+.right-col:nth-child(3) {
+    padding-top: 400px;
+}
+
+.cta-content button {
+    background-color: #596D48;
+    color: #FDFAF6;
+    border: none;
+    font-size: 1rem;
+    border-radius: 6px;
+    padding: 12px 40px;
+    margin-bottom: 22px;
+    cursor: pointer;
+}
+
+.cta-content button:hover {
+  background-color: #333;
+}
+
+.cta-content button:active {
+  transform: translateY(1px);
+}
+
+.cta-content .log-in-btn {
+    color:#596D48;
+    text-decoration: none;
+    font-weight: bold;
+}
